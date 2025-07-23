@@ -2,7 +2,7 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: {{ include "matrixinfer.fullname" . }}-webhook
+  name: {{ include "matrixinfer.fullname" . }}-registry-webhook
   namespace: {{ .Release.Namespace }}
   labels:
     app.kubernetes.io/component: webhook

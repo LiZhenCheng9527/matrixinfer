@@ -16,7 +16,7 @@ webhooks:
     timeoutSeconds: 30
     clientConfig:
       service:
-        name: {{ include "matrixinfer.fullname" . }}-webhook
+        name: {{ include "matrixinfer.fullname" . }}-registry-webhook
         namespace: {{ .Release.Namespace }}
         path: "/validate-registry-matrixinfer-ai-v1alpha1-model"
         port: 443
