@@ -44,7 +44,7 @@ help: ## Display this help.
 
 ##@ Development
 
-.PHONY: gen-crd
+.PHONY: gen-crd-gen
 gen-crd: controller-gen 
 	$(CONTROLLER_GEN) crd paths="./pkg/apis/networking/..." output:crd:artifacts:config=charts/kthena/charts/networking/crds
 	$(CONTROLLER_GEN) crd paths="./pkg/apis/workload/..." output:crd:artifacts:config=charts/kthena/charts/workload/crds
